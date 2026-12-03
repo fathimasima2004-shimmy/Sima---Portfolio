@@ -31,7 +31,7 @@ I'm **Fathima Sima**, a BICT (Hons) undergraduate at the University of Vavuniya,
 - JavaScript
 
 ## 🌐 Live Portfolio
-[View My Portfolio](https://github.com/fathimasima2004-shimmy/Sima---Portfolio)
+[View My Portfolio](https://sima-portfolio-t0l6.netlify.app/)
 
 ## 📫 Contact Me
 - **Email:** fathimasima2004@gmail.com
