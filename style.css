@@ -93,6 +93,7 @@ p { margin: 0 0 1rem; }
 .card-visual { height: 170px; display: grid; place-items: center; font-size: 3.4rem; color: #fff; }
 .v1 { background: radial-gradient(circle at 20% 20%, #a78bfa, transparent 55%), linear-gradient(135deg, #5b21b6, #1b1033); }
 .v2 { background: radial-gradient(circle at 80% 20%, #8b5cf6, transparent 55%), linear-gradient(135deg, #3b1d7a, #120d24); }
+.v3 { background: radial-gradient(circle at 50% 80%, #c4b5fd, transparent 55%), linear-gradient(135deg, #4c1d95, #0f0a1f); }
 .card-body { padding: 24px; display: flex; flex-direction: column; flex: 1; }
 .card-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
 .card h3 { font-size: 1.3rem; }
